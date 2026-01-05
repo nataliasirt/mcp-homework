@@ -1,0 +1,10 @@
+[project]
+name = "mcp-homework"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.14.2",
+    "minsearch>=0.0.7",
+]

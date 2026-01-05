@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mcp-homework": {
+      "command": "uv",
+      "args": ["run", "python", "main.py"]
+    }
+  }
+}
